@@ -333,7 +333,9 @@
     <nav class="navbar navbar-expand-lg">
         <div class="container">
             <a class="navbar-brand" href="#">
-                <img src="https://via.placeholder.com/150x50?text=Marks+Intl+Bank" alt="Marks International Bank">
+                {{-- <img src="https://via.placeholder.com/150x50?text=Marks+Intl+Bank" alt="Marks International Bank"> --}}
+                <p>Marks International Bank</p>
+
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
